@@ -1,0 +1,2626 @@
+{
+ "run": "2026-11-29, local speech server on a MacBook Air, demo/live-site/speech/room_scenarios.py (see docs/voice-room-filter.md)",
+ "seconds": 1137,
+ "learners": [
+  "Samantha",
+  "Daniel",
+  "Karen",
+  "Rishi"
+ ],
+ "results": {
+  "raw / setup print / cut-off 0.18 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 0,
+   "other_turns": 80,
+   "wrongly_answered": 20,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 8
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 9
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 3
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.73,
+     "median": 0.83,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.17,
+     "max": 0.32
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.03,
+     "median": 0.15,
+     "max": 0.37
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.02,
+     "median": 0.1,
+     "max": 0.27
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.16
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.78,
+     "median": 0.84,
+     "max": 0.88
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.57,
+     "median": 0.79,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.45,
+     "median": 0.72,
+     "max": 0.87
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.52,
+     "median": 0.78,
+     "max": 0.89
+    }
+   },
+   "drops": {},
+   "meta_checks": 144,
+   "meta_fails": 44,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "raw / setup print / cut-off 0.25 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 0,
+   "other_turns": 80,
+   "wrongly_answered": 9,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 5
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 3
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.73,
+     "median": 0.83,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.17,
+     "max": 0.32
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.03,
+     "median": 0.15,
+     "max": 0.37
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.02,
+     "median": 0.1,
+     "max": 0.27
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.16
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.78,
+     "median": 0.84,
+     "max": 0.88
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.57,
+     "median": 0.79,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.45,
+     "median": 0.72,
+     "max": 0.87
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.52,
+     "median": 0.78,
+     "max": 0.89
+    }
+   },
+   "drops": {},
+   "meta_checks": 144,
+   "meta_fails": 44,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "raw / setup print / cut-off 0.32 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 0,
+   "other_turns": 80,
+   "wrongly_answered": 2,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.73,
+     "median": 0.83,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.17,
+     "max": 0.32
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.03,
+     "median": 0.15,
+     "max": 0.37
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.02,
+     "median": 0.1,
+     "max": 0.27
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.16
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.78,
+     "median": 0.84,
+     "max": 0.88
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.57,
+     "median": 0.79,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.45,
+     "median": 0.72,
+     "max": 0.87
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.52,
+     "median": 0.78,
+     "max": 0.89
+    }
+   },
+   "drops": {},
+   "meta_checks": 144,
+   "meta_fails": 44,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "raw / turns print / cut-off 0.18 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 0,
+   "other_turns": 80,
+   "wrongly_answered": 24,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 7
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 12
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 4
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.87,
+     "max": 0.95
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.16,
+     "max": 0.29
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.01,
+     "median": 0.18,
+     "max": 0.34
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.12,
+     "max": 0.34
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.18
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.83,
+     "max": 0.83
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.65,
+     "median": 0.86,
+     "max": 0.9
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.84,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.5,
+     "median": 0.76,
+     "max": 0.91
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.6,
+     "median": 0.82,
+     "max": 0.93
+    }
+   },
+   "drops": {},
+   "meta_checks": 144,
+   "meta_fails": 44,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "raw / turns print / cut-off 0.25 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 0,
+   "other_turns": 80,
+   "wrongly_answered": 8,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 4
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 3
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.87,
+     "max": 0.95
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.16,
+     "max": 0.29
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.01,
+     "median": 0.18,
+     "max": 0.34
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.12,
+     "max": 0.34
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.18
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.83,
+     "max": 0.83
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.65,
+     "median": 0.86,
+     "max": 0.9
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.84,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.5,
+     "median": 0.76,
+     "max": 0.91
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.6,
+     "median": 0.82,
+     "max": 0.93
+    }
+   },
+   "drops": {},
+   "meta_checks": 144,
+   "meta_fails": 44,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "raw / turns print / cut-off 0.32 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 0,
+   "other_turns": 80,
+   "wrongly_answered": 3,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.87,
+     "max": 0.95
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.16,
+     "max": 0.29
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.01,
+     "median": 0.18,
+     "max": 0.34
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.12,
+     "max": 0.34
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.18
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.83,
+     "max": 0.83
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.65,
+     "median": 0.86,
+     "max": 0.9
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.84,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.5,
+     "median": 0.76,
+     "max": 0.91
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.6,
+     "median": 0.82,
+     "max": 0.93
+    }
+   },
+   "drops": {},
+   "meta_checks": 144,
+   "meta_fails": 44,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean / setup print / cut-off 0.18 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 16,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 8
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 5
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 3
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.73,
+     "median": 0.83,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.17,
+     "max": 0.32
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.03,
+     "median": 0.15,
+     "max": 0.37
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.02,
+     "median": 0.1,
+     "max": 0.27
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.16
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.78,
+     "median": 0.84,
+     "max": 0.88
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.57,
+     "median": 0.79,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.45,
+     "median": 0.72,
+     "max": 0.87
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.52,
+     "median": 0.78,
+     "max": 0.89
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean / setup print / cut-off 0.25 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 7,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 5
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.73,
+     "median": 0.83,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.17,
+     "max": 0.32
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.03,
+     "median": 0.15,
+     "max": 0.37
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.02,
+     "median": 0.1,
+     "max": 0.27
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.16
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.78,
+     "median": 0.84,
+     "max": 0.88
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.57,
+     "median": 0.79,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.45,
+     "median": 0.72,
+     "max": 0.87
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.52,
+     "median": 0.78,
+     "max": 0.89
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": [
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "second person",
+     "level": -40,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "second person",
+     "level": -34,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "second person",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.6,
+     "heard": "What is seven times age already?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "TV",
+     "level": -40,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "TV",
+     "level": -34,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "TV",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -40,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -34,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -28,
+     "same_answer": true,
+     "wer": 1.0,
+     "heard": "What is 7 times 8? 7 times 8 is 56."
+    },
+    {
+     "learner": "Samantha",
+     "line": "Can you explain why the sky looks blue during the day?",
+     "with": "second person",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.36,
+     "heard": "Can you explain why a star exploded during the day?"
+    },
+    {
+     "learner": "Samantha",
+     "line": "Can you explain why the sky looks blue during the day?",
+     "with": "TV",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.64,
+     "heard": "Can you explain why the sky looks blue during the day? To reach the coast by high day."
+    },
+    {
+     "learner": "Samantha",
+     "line": "I think the answer is the mitochondria.",
+     "with": "tutor's echo",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.29,
+     "heard": "I think the answer is the mitochondria is 56."
+    },
+    {
+     "learner": "Samantha",
+     "line": "Wait, can you go back to the part about fractions?",
+     "with": "TV",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.7,
+     "heard": "Wait, can you go back to the part about fraction to reach the coast by Friday?"
+    },
+    {
+     "learner": "Daniel",
+     "line": "What is seven times eight?",
+     "with": "second person",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Daniel",
+     "line": "What is seven times eight?",
+     "with": "TV",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is Devon times a?"
+    },
+    {
+     "learner": "Daniel",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -40,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Daniel",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -34,
+     "same_answer": true,
+     "wer": 0.4,
+     "heard": "What is seven times eight?"
+    },
+    {
+     "learner": "Daniel",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -28,
+     "same_answer": true,
+     "wer": 1.0,
+     "heard": "What is 7 times 8? 7 times 8 is 56."
+    },
+    {
+     "learner": "Daniel",
+     "line": "I think the answer is the mitochondria.",
+     "with": "second person",
+     "level": -34,
+     "same_answer": true,
+     "wer": 0.29,
+     "heard": "I think the answer is limitochondria."
+    },
+    {
+     "learner": "Daniel",
+     "line": "I think the answer is the mitochondria.",
+     "with": "tutor's echo",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.43,
+     "heard": "I think the answer is limited on Ri."
+    },
+    {
+     "learner": "Karen",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -40,
+     "same_answer": true,
+     "wer": 0.8,
+     "heard": "What is seven times eight or eight?"
+    },
+    {
+     "learner": "Karen",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -34,
+     "same_answer": true,
+     "wer": 0.6,
+     "heard": "What is seven times eight or"
+    },
+    {
+     "learner": "Karen",
+     "line": "What is seven times eight?",
+     "with": "tutor's echo",
+     "level": -28,
+     "same_answer": true,
+     "wer": 1.0,
+     "heard": "What is 7 times 8? 7 times 8 is 56."
+    },
+    {
+     "learner": "Karen",
+     "line": "I think the answer is the mitochondria.",
+     "with": "second person",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.29,
+     "heard": "I think the answer is the Mitch Andrea."
+    },
+    {
+     "learner": "Karen",
+     "line": "I think the answer is the mitochondria.",
+     "with": "tutor's echo",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.29,
+     "heard": "I think the answer is the Michael Chadrier."
+    },
+    {
+     "learner": "Rishi",
+     "line": "What is seven times eight?",
+     "with": "second person",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.6,
+     "heard": "What is 7 times A red?"
+    },
+    {
+     "learner": "Rishi",
+     "line": "I think the answer is the mitochondria.",
+     "with": "second person",
+     "level": -28,
+     "same_answer": true,
+     "wer": 0.43,
+     "heard": "Hiding the answer is the mitochondria."
+    }
+   ],
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean / setup print / cut-off 0.32 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 1,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.73,
+     "median": 0.83,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.17,
+     "max": 0.32
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.03,
+     "median": 0.15,
+     "max": 0.37
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.02,
+     "median": 0.1,
+     "max": 0.27
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.16
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.78,
+     "median": 0.84,
+     "max": 0.88
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.57,
+     "median": 0.79,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.45,
+     "median": 0.72,
+     "max": 0.87
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.52,
+     "median": 0.78,
+     "max": 0.89
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean / turns print / cut-off 0.18 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 18,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 7
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 6
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 4
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.87,
+     "max": 0.95
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.16,
+     "max": 0.29
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.01,
+     "median": 0.18,
+     "max": 0.34
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.12,
+     "max": 0.34
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.18
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.83,
+     "max": 0.83
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.65,
+     "median": 0.86,
+     "max": 0.9
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.84,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.5,
+     "median": 0.76,
+     "max": 0.91
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.6,
+     "median": 0.82,
+     "max": 0.93
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean / turns print / cut-off 0.25 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 6,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 4
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.87,
+     "max": 0.95
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.16,
+     "max": 0.29
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.01,
+     "median": 0.18,
+     "max": 0.34
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.12,
+     "max": 0.34
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.18
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.83,
+     "max": 0.83
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.65,
+     "median": 0.86,
+     "max": 0.9
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.84,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.5,
+     "median": 0.76,
+     "max": 0.91
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.6,
+     "median": 0.82,
+     "max": 0.93
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean / turns print / cut-off 0.32 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 2,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 0
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 0
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.75,
+     "median": 0.87,
+     "max": 0.95
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "second person, loud": {
+     "n": 21,
+     "min": 0.07,
+     "median": 0.16,
+     "max": 0.29
+    },
+    "second person, quiet": {
+     "n": 24,
+     "min": 0.01,
+     "median": 0.18,
+     "max": 0.34
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.12,
+     "max": 0.34
+    },
+    "tutor's echo": {
+     "n": 16,
+     "min": 0.03,
+     "median": 0.08,
+     "max": 0.18
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.83,
+     "max": 0.83
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.65,
+     "median": 0.86,
+     "max": 0.9
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.84,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.5,
+     "median": 0.76,
+     "max": 0.91
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.6,
+     "median": 0.82,
+     "max": 0.93
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean voice / setup print / cut-off 0.18 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 48,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 16
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 13
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 8
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 11
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.71,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.69,
+     "median": 0.82,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 16,
+     "min": 0.08,
+     "median": 0.21,
+     "max": 0.36
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.1,
+     "median": 0.19,
+     "max": 0.38
+    },
+    "tutor's echo": {
+     "n": 6,
+     "min": 0.11,
+     "median": 0.16,
+     "max": 0.22
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.8,
+     "median": 0.83,
+     "max": 0.87
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.68,
+     "median": 0.81,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.62,
+     "median": 0.8,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.78,
+     "max": 0.88
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.89
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean voice / setup print / cut-off 0.25 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 36,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 10
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 13
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 3
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 10
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.71,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.69,
+     "median": 0.82,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 16,
+     "min": 0.08,
+     "median": 0.21,
+     "max": 0.36
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.1,
+     "median": 0.19,
+     "max": 0.38
+    },
+    "tutor's echo": {
+     "n": 6,
+     "min": 0.11,
+     "median": 0.16,
+     "max": 0.22
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.8,
+     "median": 0.83,
+     "max": 0.87
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.68,
+     "median": 0.81,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.62,
+     "median": 0.8,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.78,
+     "max": 0.88
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.89
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean voice / setup print / cut-off 0.32 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 32,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 8
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 13
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 1
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 10
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.71,
+     "median": 0.84,
+     "max": 0.9
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.69,
+     "median": 0.82,
+     "max": 0.89
+    },
+    "second person, loud": {
+     "n": 16,
+     "min": 0.08,
+     "median": 0.21,
+     "max": 0.36
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.1,
+     "median": 0.19,
+     "max": 0.38
+    },
+    "tutor's echo": {
+     "n": 6,
+     "min": 0.11,
+     "median": 0.16,
+     "max": 0.22
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.8,
+     "median": 0.83,
+     "max": 0.87
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.68,
+     "median": 0.81,
+     "max": 0.87
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.62,
+     "median": 0.8,
+     "max": 0.9
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.61,
+     "median": 0.78,
+     "max": 0.88
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.58,
+     "median": 0.79,
+     "max": 0.89
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean voice / turns print / cut-off 0.18 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 53,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 19
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 13
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 8
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 13
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.74,
+     "median": 0.86,
+     "max": 0.94
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.7,
+     "median": 0.85,
+     "max": 0.94
+    },
+    "second person, loud": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.24,
+     "max": 0.38
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.08,
+     "median": 0.2,
+     "max": 0.36
+    },
+    "tutor's echo": {
+     "n": 6,
+     "min": 0.11,
+     "median": 0.18,
+     "max": 0.19
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.82,
+     "max": 0.84
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.78,
+     "median": 0.88,
+     "max": 0.92
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.67,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.69,
+     "median": 0.84,
+     "max": 0.93
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.94
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean voice / turns print / cut-off 0.25 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 40,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 13
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 13
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 4
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 10
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.74,
+     "median": 0.86,
+     "max": 0.94
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.7,
+     "median": 0.85,
+     "max": 0.94
+    },
+    "second person, loud": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.24,
+     "max": 0.38
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.08,
+     "median": 0.2,
+     "max": 0.36
+    },
+    "tutor's echo": {
+     "n": 6,
+     "min": 0.11,
+     "median": 0.18,
+     "max": 0.19
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.82,
+     "max": 0.84
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.78,
+     "median": 0.88,
+     "max": 0.92
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.67,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.69,
+     "median": 0.84,
+     "max": 0.93
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.94
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  },
+  "clean voice / turns print / cut-off 0.32 / spec": {
+   "learner_turns": 276,
+   "wrongly_dropped": 1,
+   "other_turns": 80,
+   "wrongly_answered": 33,
+   "named_turns": 8,
+   "named_answered": 8,
+   "groups": {
+    "learner": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "short answer": {
+     "turns": 24,
+     "wrong": 1
+    },
+    "learner -6 dB": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "second person, loud": {
+     "turns": 24,
+     "wrong": 8
+    },
+    "second person, quiet": {
+     "turns": 24,
+     "wrong": 13
+    },
+    "TV": {
+     "turns": 16,
+     "wrong": 2
+    },
+    "tutor's echo": {
+     "turns": 16,
+     "wrong": 10
+    },
+    "talking to someone by name": {
+     "turns": 8,
+     "wrong": 8
+    },
+    "learner over the roommate": {
+     "turns": 12,
+     "wrong": 0
+    },
+    "learner + second person": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + TV": {
+     "turns": 48,
+     "wrong": 0
+    },
+    "learner + tutor's echo": {
+     "turns": 48,
+     "wrong": 0
+    }
+   },
+   "scores": {
+    "learner": {
+     "n": 48,
+     "min": 0.74,
+     "median": 0.86,
+     "max": 0.94
+    },
+    "learner -6 dB": {
+     "n": 48,
+     "min": 0.7,
+     "median": 0.85,
+     "max": 0.94
+    },
+    "second person, loud": {
+     "n": 16,
+     "min": 0.07,
+     "median": 0.24,
+     "max": 0.38
+    },
+    "TV": {
+     "n": 16,
+     "min": 0.08,
+     "median": 0.2,
+     "max": 0.36
+    },
+    "tutor's echo": {
+     "n": 6,
+     "min": 0.11,
+     "median": 0.18,
+     "max": 0.19
+    },
+    "talking to someone by name": {
+     "n": 8,
+     "min": 0.81,
+     "median": 0.82,
+     "max": 0.84
+    },
+    "learner over the roommate": {
+     "n": 12,
+     "min": 0.78,
+     "median": 0.88,
+     "max": 0.92
+    },
+    "learner + second person": {
+     "n": 48,
+     "min": 0.67,
+     "median": 0.85,
+     "max": 0.95
+    },
+    "learner + TV": {
+     "n": 48,
+     "min": 0.69,
+     "median": 0.84,
+     "max": 0.93
+    },
+    "learner + tutor's echo": {
+     "n": 48,
+     "min": 0.72,
+     "median": 0.85,
+     "max": 0.94
+    }
+   },
+   "drops": {
+    "no words": [
+     "Karen: short answer: Forty two."
+    ]
+   },
+   "meta_checks": 144,
+   "meta_fails": 27,
+   "quiet_turns": 48,
+   "quiet_dropped": 0
+  }
+ }
+}

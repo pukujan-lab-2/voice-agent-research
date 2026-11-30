@@ -34,6 +34,7 @@ graph TD
 | `POST /warm?project=<name>` | Loads the project's `warm` stacks on their first servers ahead of a call; answers at once. |
 | `GET /health` | The pinned (or first) server's own health, plus every server's calls under `gateway`. |
 | `GET /routes` | The routes live now, and the error if the last edit was refused. |
+| `POST /stt?...&clean=1&embed=1`, `POST /voice/embed` | Forwarded like any speech request, to the call's server: Hush cleans the turn and the reply carries its speaker embedding ([decision 0024](decisions/0024-speech-server-cleans-and-fingerprints-a-turn.md), [voice-room-filter.md](voice-room-filter.md)). The gateway never keeps a voice print. |
 
 ## How to change routing or fallbacks
 

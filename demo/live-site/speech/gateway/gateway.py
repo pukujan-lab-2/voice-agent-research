@@ -27,7 +27,8 @@ import aiohttp
 from aiohttp import web
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FORWARDED = {'/stt', '/tts', '/load', '/log', '/stt/stream'}
+# /voice/embed: a setup sentence's speaker embedding (docs/decisions/0024). The gateway only forwards it; it never keeps a print.
+FORWARDED = {'/stt', '/tts', '/load', '/log', '/stt/stream', '/voice/embed'}
 HOP = {'host', 'content-length', 'transfer-encoding', 'connection', 'x-speech-call', 'x-speech-project'}
 DOWN_S = 20  # a server that refused a connection is passed over this long before it is tried again
 
