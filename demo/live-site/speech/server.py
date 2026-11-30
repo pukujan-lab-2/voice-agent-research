@@ -3,6 +3,12 @@
   GET  /stt/stream?stack=&lang=&sr=   WebSocket: the caller's audio while they talk, the turn's text when it ends (stt_stream.py)
   POST /stt?stack=&lang=   (used by speech/agent.py) body: 16 kHz mono float32 PCM (application/octet-stream) or a WAV
               file  ->  {"text", "language", "ms"}; lang is the caller's pick, left out to let the recogniser tell
+  POST /stt?...&clean=1    Hush takes a second voice and noise out of the turn before it is recognised (hush.py); adds "cleaned"
+  POST /stt?...&embed=1    adds "voice" (the speaker embedding of the turn as sent), "speech_s" and "voice_model" (voiceprint.py);
+                           embed=cleaned embeds the turn after Hush. Both off by default; without them /stt answers as before.
+                           The server never keeps a print.
+  POST /voice/embed[?clean=1]  the same body  ->  {"voice", "speech_s", "voice_model", "ms"}: a setup sentence's embedding, no text
+                           (clean=1 embeds it after Hush, to compare with embed=cleaned turns)
   POST /tts   {"text", "stack", "lang"}  ->  streamed 16-bit PCM at X-Sample-Rate Hz, first sound as soon as it is made
   POST /log   one JSON line per call turn (the widget's timings), appended to speech/turns.jsonl
   POST /load?stack=        swap a stack's models in (and the others' out) ahead of its first request; without call=1 it leaves a stack in use alone (stack_hold.py)
@@ -29,16 +35,19 @@ two stacks share stay. Stacks.use() is the one place that happens.
 Run: speech/.venv/bin/python speech/server.py [--port 8799]   (server.ts starts it when it isn't running)
 """
 import argparse, atexit, base64, contextlib, ctypes, gc, io, json, os, re, subprocess, sys, threading, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import numpy as np
 import soundfile as sf
 
 from activity import Activity
+from hush import Hush, removed_db, resample
 from leases import Leases
 import stt_stream
 from stack_hold import DEFAULT_HOLD_S, StackHold
 from voice_config import STACKS
+from voiceprint import VoicePrint
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS = os.path.join(HERE, 'models')
@@ -58,6 +67,23 @@ IDLE_UNLOAD_S = float(os.environ.get('SPEECH_IDLE_UNLOAD_S', 0))
 
 def log(*a):
     print(time.strftime('%H:%M:%S'), *a, flush=True)
+
+
+# Hearing the caller, not the room (docs/voice-room-filter.md): both load once, on first use, and are off where their files are
+# missing; a request that asks for them then gets its audio as it came (cleaned: false) or voice: null, never an error.
+HUSH = Hush(log=log)
+VOICE = VoicePrint(log=log)
+_EMBED = ThreadPoolExecutor(max_workers=2, thread_name_prefix='voiceprint')  # a turn's embedding runs beside its recognition
+
+
+def flag(q: dict, name: str) -> bool:
+    return q.get(name, '') in ('1', 'true', 'yes', 'cleaned')
+
+
+def clean(audio: np.ndarray, sr: int) -> tuple[np.ndarray, int, dict]:
+    """Hush over the turn: the audio to recognise, its rate, and what clean=1 adds to the reply (cleaned, removed_db)."""
+    out, rate, cleaned = HUSH.clean(audio, sr)
+    return out, rate, ({'cleaned': True, 'removed_db': removed_db(resample(audio, sr), out)} if cleaned else {'cleaned': False})
 
 
 class Stt:
@@ -455,6 +481,13 @@ def read_audio(body: bytes, ctype: str, sr_param: str | None):
     return audio, sr
 
 
+def room_state(part) -> str:
+    """'on', why it is off, or 'loading' before its first use (main() loads both in the background at start)."""
+    if not part._loaded:
+        return 'loading'
+    return 'on' if part.off_reason is None else f'off: {part.off_reason}'
+
+
 def handler(stacks: Stacks, turns_path: str):
     class H(BaseHTTPRequestHandler):
         protocol_version = 'HTTP/1.1'
@@ -488,7 +521,8 @@ def handler(stacks: Stacks, turns_path: str):
                 return self.json(200, {'ok': True, 'stt': parts['listens'], 'tts': parts['speaks'], 'rate': 24000, 'active': stacks.active,
                                        'loaded': sorted(stacks.made), 'last_swap': stacks.last_swap,
                                        'calls': LEASES.count(), 'calls_by_stack': LEASES.by_stack(), 'max_calls': MAX_CALLS,
-                                       'rates': {'kokoro': 24000, 'pocket-tts': 24000, 'lfm3-audio': 24000}, **ACTIVITY.snapshot()})
+                                       'rates': {'kokoro': 24000, 'pocket-tts': 24000, 'lfm3-audio': 24000},
+                                       'hush': room_state(HUSH), 'voice_match': room_state(VOICE), **ACTIVITY.snapshot()})
             self.json(404, {'error': 'not found'})
 
         def do_POST(self):
@@ -505,16 +539,40 @@ def handler(stacks: Stacks, turns_path: str):
                 except Exception as e:  # noqa: BLE001
                     return self.json(400, {'error': f'bad audio: {e}'})
                 lang = q.get('lang') or None
+                extra: dict = {}
+                # The voice is measured on the turn as sent: Hush takes a roommate out of their own turn, and with them the sign that
+                # it was theirs (docs/voice-room-filter.md). embed=cleaned measures the cleaned turn instead.
+                voice = _EMBED.submit(VOICE.fields, audio, sr) if flag(q, 'embed') else None
+                if flag(q, 'clean'):
+                    audio, sr, extra = clean(audio, sr)
+                if q.get('embed') == 'cleaned':
+                    voice = _EMBED.submit(VOICE.fields, audio, sr)
                 if len(audio) < sr * 0.15:
-                    return self.json(200, {'text': '', 'language': lang or '', 'ms': 0})
+                    return self.json(200, {'text': '', 'language': lang or '', 'ms': 0, **extra, **(voice.result() if voice else {})})
                 with stacks.use(q.get('stack', '')) as stack:
                     listener = stacks.part(stack, 'listens')
                     t = time.time()  # the turn's time, not the wait for a swap
                     text, heard = listener(audio, sr, lang)
                     confidence = listener.confidence
                 ms = round((time.time() - t) * 1000)
+                if voice:
+                    extra.update(voice.result())
                 log(f'stt {ms} ms, {len(audio) / sr:.1f} s audio, {heard}:', text[:80])
-                return self.json(200, {'text': text, 'language': heard, 'ms': ms, 'seconds': round(len(audio) / sr, 2), 'confidence': confidence})
+                return self.json(200, {'text': text, 'language': heard, 'ms': ms, 'seconds': round(len(audio) / sr, 2), 'confidence': confidence, **extra})
+            if path == '/voice/embed':
+                # A setup sentence's voice, with no recognition: no stack is loaded or swapped for it.
+                try:
+                    audio, sr = read_audio(self.body(), self.headers.get('content-type', ''), q.get('sr'))
+                except Exception as e:  # noqa: BLE001
+                    return self.json(400, {'error': f'bad audio: {e}'})
+                if not VOICE.on:
+                    return self.json(503, {'error': 'voice_match_off', 'reason': VOICE.off_reason})
+                extra = {}
+                if flag(q, 'clean'):
+                    audio, sr, extra = clean(audio, sr)
+                t = time.time()
+                got = VOICE.fields(audio, sr)
+                return self.json(200, {**got, 'ms': round((time.time() - t) * 1000), 'seconds': round(len(audio) / sr, 2), **extra})
             if path == '/load':
                 # Swap a stack's models in (and the others' out) ahead of its first request: the agent asks before it greets.
                 t = time.time()
@@ -608,6 +666,7 @@ def main():
         with stacks.use(a.stack):
             pass
         log(f'{stacks.active} ready in {time.time() - t:.1f} s')
+    threading.Thread(target=lambda: (HUSH.on, VOICE.on), daemon=True).start()  # so clean=1 and embed=1 don't wait on a load
     if IDLE_UNLOAD_S:
         threading.Thread(target=idle_unload, args=(stacks,), daemon=True).start()
     srv = ThreadingHTTPServer(('127.0.0.1', a.port), handler(stacks, os.path.join(HERE, 'turns.jsonl')))

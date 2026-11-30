@@ -49,7 +49,11 @@ async def fake(name: str, got: list):
 
     async def stt(r):
         got.append((name, '/stt', r.query.get('stack')))
-        return web.json_response({'text': f'heard on {name}'})
+        return web.json_response({'text': f'heard on {name}', 'query': dict(r.query)})
+
+    async def embed(r):
+        got.append((name, '/voice/embed', r.query.get('stack')))
+        return web.json_response({'voice': [0.6, 0.8], 'speech_s': 1.2, 'bytes': len(await r.read()), 'query': dict(r.query)})
 
     async def load(r):
         got.append((name, '/load', r.query.get('stack')))
@@ -72,6 +76,7 @@ async def fake(name: str, got: list):
     app = web.Application()
     app.router.add_post('/tts', tts)
     app.router.add_post('/stt', stt)
+    app.router.add_post('/voice/embed', embed)
     app.router.add_post('/load', load)
     app.router.add_get('/health', health)
     app.router.add_get('/stt/stream', stream)
@@ -167,6 +172,18 @@ class GatewayTest(unittest.IsolatedAsyncioTestCase):
         r = await self.client.post('/stt', data=b'RIFF')
         self.assertEqual((await r.json())['text'], 'heard on pro')
         self.assertEqual(self.gw.pins, {})
+
+    async def test_voice_embed_and_the_room_flags_reach_the_calls_server(self):
+        await self.say('a', 'multilingual')  # the call is on Windows: its setup sentence goes there too
+        r = await self.client.post('/voice/embed?clean=1', data=b'RIFF0000', headers={'X-Speech-Call': 'a'})
+        self.assertEqual(r.status, 200)
+        b = await r.json()
+        self.assertEqual((b['voice'], b['bytes'], b['query'].get('clean')), ([0.6, 0.8], 8, '1'))
+        r = await self.client.post('/stt?clean=1&embed=1', data=b'RIFF', headers={'X-Speech-Call': 'a'})
+        q = (await r.json())['query']
+        self.assertEqual((q.get('clean'), q.get('embed')), ('1', '1'))
+        self.assertEqual([(n, p) for n, p, _ in self.got if p != '/tts'], [('windows', '/voice/embed'), ('windows', '/stt')])
+        self.assertEqual(list(self.gw.pins), ['a'], 'the gateway pins the call as before and keeps nothing else')
 
     async def test_an_unreachable_host_is_passed_over(self):
         await self.win.close()
