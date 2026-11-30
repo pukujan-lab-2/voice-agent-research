@@ -62,6 +62,29 @@ Starting revision, material inputs/configuration, runtime, exact command or prom
 
 No checkpoints yet.
 
+### 2026-11-30 02:31:10 UTC — Claude
+
+<!-- continuity:checkpoint {"agent":"Claude","blocked":["The cut-off needs real recordings of the owner before a project sets it"],"changed":["demo/live-site/speech/{server,hush,voiceprint,room_scenarios}.py, get_room_filter.sh, tests/test_room_filter.py, gateway/gateway.py, docs/voice-room-filter.md, docs/decisions/0024"],"completed":["A tutor could not tell a learner from the room; the speech server now cleans a turn with Hush (clean=1) and returns the voice of the turn as sent (embed=1, POST /voice/embed), both off by default, and the gateway forwards /voice/embed"],"decisions":["embed=1 measures the turn as sent, not the cleaned turn (decision 0024)"],"evidence":["npm run check exits 0 on 123b68c (2026-11-29). Scenario set on a local server, 4 say learner voices, 364 turns each way: with Hush for the words and a setup print, cut-off 0.25 wrongly dropped 1 of 276 learner turns and wrongly answered 7 of 80 room turns; 0.32: 1 of 276 and 1 of 80. Measuring the voice after Hush answered 36 of 80. No learner line 6 dB quieter was dropped (0 of 48). Hush libweya_nc built for arm64 macOS in 3 min 27 s"],"next_action":"Owner reviews and merges the pull request; then run get_room_filter.sh on the Pro","protocol_version":"0.1.0-draft","schema":"project-continuity.checkpoint.v1","task_id":"WCP-0128","timestamp":"2026-11-30T02:31:10Z"} -->
+<!-- continuity:checkpoint-operation {"payload_sha256":"29861f31e93717b57749a4720f5afc3943ffefed3cd9cab1cddf4fa11b934fb5","request_id":"88ceba3db3464777b408d1a212549fa5","schema":"project-continuity.checkpoint-operation.v1","task_id":"WCP-0128"} -->
+
+Completed:
+- A tutor could not tell a learner from the room; the speech server now cleans a turn with Hush (clean=1) and returns the voice of the turn as sent (embed=1, POST /voice/embed), both off by default, and the gateway forwards /voice/embed
+
+Evidence:
+- npm run check exits 0 on 123b68c (2026-11-29). Scenario set on a local server, 4 say learner voices, 364 turns each way: with Hush for the words and a setup print, cut-off 0.25 wrongly dropped 1 of 276 learner turns and wrongly answered 7 of 80 room turns; 0.32: 1 of 276 and 1 of 80. Measuring the voice after Hush answered 36 of 80. No learner line 6 dB quieter was dropped (0 of 48). Hush libweya_nc built for arm64 macOS in 3 min 27 s
+
+Decisions:
+- embed=1 measures the turn as sent, not the cleaned turn (decision 0024)
+
+Changed:
+- demo/live-site/speech/{server,hush,voiceprint,room_scenarios}.py, get_room_filter.sh, tests/test_room_filter.py, gateway/gateway.py, docs/voice-room-filter.md, docs/decisions/0024
+
+Blocked/uncertain:
+- The cut-off needs real recordings of the owner before a project sets it
+
+Next:
+- Owner reviews and merges the pull request; then run get_room_filter.sh on the Pro
+
 ## Handoff
 
 Read PROJECT → CURRENT → this task → minimum relevant spec. Checkpoint before stopping.
